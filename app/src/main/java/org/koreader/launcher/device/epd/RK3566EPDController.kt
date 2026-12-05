@@ -14,7 +14,7 @@ class RK3566EPDController : RK35xxEPDController(), EPDInterface {
     }
 
     override fun getWaveformFull(): Int {
-        return EPD_AUTO
+        return EPD_FULL
     }
 
     override fun getWaveformPartial(): Int {
