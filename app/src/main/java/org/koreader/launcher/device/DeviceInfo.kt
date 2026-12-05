@@ -72,6 +72,7 @@ object DeviceInfo {
         MEEBOOK_M6,
         MEEBOOK_M6C,
         MEEBOOK_M7,
+        MEEBOOK_G7S,
         MEEBOOK_P6,
         MOAAN_MIX7,
         MOOINKPLUS2C,
@@ -341,6 +342,11 @@ object DeviceInfo {
             // Meebook M7
             MANUFACTURER == "haoqing" && MODEL == "m7"
             -> Id.MEEBOOK_M7
+
+            // Meebook G7S (Haoqing RK356x board)
+            MANUFACTURER == "haoqing" && MODEL == "g7s"
+                && DEVICE == "g7s" && PRODUCT == "g7s" && HARDWARE == "rk30board"
+            -> Id.MEEBOOK_G7S
 
             // Meebook P6
             MANUFACTURER == "haoqing" && MODEL == "p6"
