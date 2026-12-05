@@ -43,6 +43,7 @@ abstract class RK35xxEPDController {
         private const val TAG = "EPD"
 
         const val EPD_AUTO = 0
+        const val EPD_FULL = 1
 
         @SuppressLint("WrongConstant")
         fun requestEpdMode(view: View): Boolean {
