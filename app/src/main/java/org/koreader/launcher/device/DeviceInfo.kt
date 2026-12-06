@@ -343,9 +343,12 @@ object DeviceInfo {
             MANUFACTURER == "haoqing" && MODEL == "m7"
             -> Id.MEEBOOK_M7
 
-            // Meebook G7S (Haoqing RK356x board)
-            MANUFACTURER == "haoqing" && MODEL == "g7s"
-                && DEVICE == "g7s" && PRODUCT == "g7s" && HARDWARE == "rk30board"
+            // Meebook G7S (Haoqing RK356x board).
+            // Firmware variants may expose the model identifier in different
+            // Build fields; require Haoqing identity plus an exact G7S field.
+            (MANUFACTURER == "haoqing" || BRAND == "haoqing")
+                && (MODEL == "g7s" || DEVICE == "g7s" || PRODUCT == "g7s")
+                && (HARDWARE == "rk30board" || HARDWARE == "rk356x")
             -> Id.MEEBOOK_G7S
 
             // Meebook P6
